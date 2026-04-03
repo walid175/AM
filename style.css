@@ -1,0 +1,245 @@
+:root {
+    --sand: #ede0c8;
+    --brown: #5c4432;
+    --gold: #d6a85f;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #f8f5ef;
+}
+
+/* Header */
+.main-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Badge */
+.saudi-badge {
+    position: absolute;
+    left: 30px;
+    top: 0;
+    background: #006c35;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 0 0 10px 10px;
+    font-size: 12px;
+}
+
+/* Navbar */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo-box {
+    background: var(--brown);
+    color: var(--gold);
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.brand-name {
+    font-weight: 900;
+    color: var(--brown);
+}
+
+.brand-tagline {
+    font-size: 12px;
+    color: #777;
+}
+
+/* Links */
+.nav-links {
+    display: flex;
+    gap: 12px;
+    list-style: none;
+}
+
+/* Link Style 🔥 */
+.nav-links a {
+    padding: 10px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--brown);
+
+    transition: 0.25s;
+
+    background: rgba(255,255,255,0.5);
+}
+
+/* Hover */
+.nav-links a:hover {
+    background: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* Click */
+.nav-links a:active {
+    transform: scale(0.95);
+}
+
+/* Active */
+.nav-links .active {
+    background: var(--gold);
+    color: white;
+}
+
+/* WhatsApp */
+.whatsapp-btn {
+    background: #25d366 !important;
+    color: white !important;
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+}
+
+.arrow {
+    font-size: 10px;
+    margin-right: 5px;
+    transition: 0.3s;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 55px;
+    right: 0;
+    background: white;
+    border-radius: 12px;
+    min-width: 200px;
+
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+
+    transition: 0.3s;
+}
+
+.dropdown.active .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown.active .arrow {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px;
+}
+
+.dropdown-menu a:hover {
+    background: #f3ede2;
+}
+
+
+
+
+/* hero */
+
+.hero {
+    position: relative;
+    height: 90vh;
+
+    background: url('https://png.pngtree.com/thumb_back/fh260/background/20250322/pngtree-a-lineup-of-colorful-trucks-including-yellow-blue-and-white-parked-image_17129257.jpg') center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* طبقة تعتيم */
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+}
+
+/* المحتوى */
+.hero-content {
+    position: relative;
+    color: white;
+    max-width: 800px;
+}
+
+/* العنوان */
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+/* النص */
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* الأزرار */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* زر رئيسي */
+.btn-primary {
+    background: #d6a85f;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #b8934e;
+    transform: translateY(-2px);
+}
+
+/* زر ثانوي */
+.btn-secondary {
+    border: 2px solid white;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: black;
+}
